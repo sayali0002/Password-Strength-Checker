@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10172b, #202b48);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #b7c4dc;
+    line-height: 1.5;
+}
+
+.card {
+    background: #202d49;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.card h2 {
+    margin-bottom: 22px;
+    color: #ffffff;
+}
+
+.card h3 {
+    margin: 22px 0 12px;
+    font-size: 17px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #dce6f8;
+}
+
+.password-box,
+.generated-box {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #455777;
+    border-radius: 8px;
+    background: #111c32;
+    color: white;
+    outline: none;
+    font-size: 15px;
+    min-width: 0;
+}
+
+input:focus {
+    border-color: #65a8ff;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#togglePassword {
+    background: #405475;
+    color: white;
+}
+
+.strength-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#strengthText {
+    color: #b7c4dc;
+}
+
+.progress {
+    height: 10px;
+    background: #111c32;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    width: 0%;
+    height: 100%;
+    background: #e45b5b;
+    transition: width 0.3s ease;
+}
+
+.checklist {
+    list-style: none;
+}
+
+.checklist li {
+    padding: 9px;
+    margin-bottom: 7px;
+    background: #17233b;
+    border-radius: 6px;
+    color: #ff8585;
+    font-size: 14px;
+}
+
+.checklist li.valid {
+    color: #65e6a1;
+}
+
+.suggestions {
+    background: #17233b;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.suggestions h3 {
+    margin-top: 0;
+    color: #72b7ff;
+}
+
+.suggestions ul {
+    padding-left: 20px;
+}
+
+.suggestions li {
+    margin: 10px 0;
+    color: #dce6f8;
+    line-height: 1.5;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin: 12px 0 20px;
+    accent-color: #65a8ff;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.options label {
+    margin: 0;
+    font-size: 14px;
+}
+
+.options input {
+    accent-color: #65a8ff;
+}
+
+.main-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #386de5, #8a50d9);
+    color: white;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.generated-box input {
+    flex: 1;
+}
+
+#copyBtn {
+    background: #1caa76;
+    color: white;
+}
+
+#copyMessage {
+    color: #65e6a1;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #9baac5;
+    font-size: 13px;
+    line-height: 2;
+    padding: 15px 0;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .options {
+        grid-template-columns: 1fr;
+    }
+
+    .password-box,
+    .generated-box {
+        gap: 6px;
+    }
+}

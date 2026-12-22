@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">🔐</div>
+            <h1>Password Security Checker</h1>
+            <p>Analyze your password and create a stronger one.</p>
+        </header>
+
+        <!-- Password Checker -->
+        <section class="card">
+
+            <h2>Check Your Password</h2>
+
+            <label for="password">Enter your password</label>
+
+            <div class="password-box">
+                <input type="password" id="password"
+                    placeholder="Enter your password"
+                    autocomplete="new-password">
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+            </div>
+
+            <div class="strength-info">
+                <span id="strengthText">No password entered</span>
+                <span id="scoreText">0/100</span>
+            </div>
+
+            <div class="progress">
+                <div id="strengthBar"></div>
+            </div>
+
+            <h3>Security Checklist</h3>
+
+            <ul class="checklist">
+                <li id="length">✗ At least 12 characters</li>
+                <li id="uppercase">✗ Uppercase letter (A-Z)</li>
+                <li id="lowercase">✗ Lowercase letter (a-z)</li>
+                <li id="number">✗ Number (0-9)</li>
+                <li id="special">✗ Special character (!@#$)</li>
+                <li id="pattern">✗ No obvious repeated or sequential patterns</li>
+            </ul>
+
+            <div class="suggestions">
+                <h3>Security Suggestions</h3>
+                <ul id="suggestionList">
+                    <li>Enter a password to start analysis.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Password Generator -->
+        <section class="card">
+
+            <h2>Generate Secure Password</h2>
+
+            <label for="passwordLength">
+                Password Length:
+                <span id="lengthValue">16</span>
+            </label>
+
+            <input type="range" id="passwordLength"
+                min="8" max="32" value="16">
+
+            <div class="options">
+                <label><input type="checkbox" id="genUpper" checked>
+                    Uppercase</label>
+
+                <label><input type="checkbox" id="genLower" checked>
+                    Lowercase</label>
+
+                <label><input type="checkbox" id="genNumber" checked>
+                    Numbers</label>
+
+                <label><input type="checkbox" id="genSpecial" checked>
+                    Special characters</label>
+            </div>
+
+            <button id="generateBtn" class="main-btn">
+                Generate Password
+            </button>
+
+            <div class="generated-box">
+                <input type="text" id="generatedPassword"
+                    placeholder="Your generated password"
+                    readonly>
+
+                <button id="copyBtn" type="button">Copy</button>
+            </div>
+
+            <p id="copyMessage"></p>
+
+        </section>
+
+        <footer>
+            <p>🔒 Your password is analyzed locally in your browser.</p>
+            <p>Password Security Checker | Mini Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
